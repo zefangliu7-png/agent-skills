@@ -1,0 +1,21 @@
+{
+  "name": "academic-craft-kit",
+  "displayName": "Academic & Engineering Craft Kit",
+  "version": "1.0.0",
+  "description": "End-to-end verifiable academic and engineering delivery: spec-driven reports with citation checks, deterministic SVG circuit/physics diagrams, and high-craft HTML or 4K layered animated PPTX slide decks.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "zefangliu7-png",
+    "url": "https://github.com/zefangliu7-png"
+  },
+  "homepage": "https://github.com/zefangliu7-png/agent-skills/tree/main/plugins/academic-craft-kit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zefangliu7-png/agent-skills"
+  },
+  "suggestedPrompts": [
+    "Set up a SPEC-driven literature review or engineering report and verify citation and table closure",
+    "Build a deterministic spec-to-SVG circuit or mechanics diagram renderer with overlap and mismatch guards",
+    "Create a restrained 16:9 interactive HTML slide deck and assemble a 4K layered animated PPTX with speaker notes"
+  ]
+}

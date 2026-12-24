@@ -1,0 +1,21 @@
+{
+  "name": "local-ai-app-kit",
+  "displayName": "Local-First AI & macOS App Kit",
+  "version": "1.0.0",
+  "description": "Architect zero-trust local-first AI apps, encrypted multi-device sync, China-mainland direct LLM gateways, and lightweight native Swift WKWebView macOS companion apps.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "zefangliu7-png",
+    "url": "https://github.com/zefangliu7-png"
+  },
+  "homepage": "https://github.com/zefangliu7-png/agent-skills/tree/main/plugins/local-ai-app-kit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zefangliu7-png/agent-skills"
+  },
+  "suggestedPrompts": [
+    "Design a zero-trust client-side encrypted sync backend shared across Edge Workers and Node SQLite",
+    "Harden our multi-provider AI gateway with China-mainland direct CORS routing, SSRF defenses, and 429 cooldowns",
+    "Wrap a local Node.js dashboard into a native Swift WKWebView macOS .app with loopback Host checks"
+  ]
+}

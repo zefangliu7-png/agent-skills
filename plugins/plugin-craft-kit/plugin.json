@@ -1,0 +1,21 @@
+{
+  "name": "plugin-craft-kit",
+  "displayName": "Plugin & Skill Craft Kit",
+  "version": "1.0.0",
+  "description": "Author, validate, and security-harden reusable AI Agent Skills and Antigravity Plugins distilled from real software projects.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "zefangliu7-png",
+    "url": "https://github.com/zefangliu7-png"
+  },
+  "homepage": "https://github.com/zefangliu7-png/agent-skills/tree/main/plugins/plugin-craft-kit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zefangliu7-png/agent-skills"
+  },
+  "suggestedPrompts": [
+    "Distill lessons from this project into a reusable Antigravity Skill with a read-only validator",
+    "Package my related skills and rules into a clean Antigravity Plugin with plugin.json and logo",
+    "Audit and refactor an existing SKILL.md for trigger precision, progressive disclosure, and security hygiene"
+  ]
+}
